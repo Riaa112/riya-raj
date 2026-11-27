@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riya Raj | Personal Portfolio</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            bgMain: '#0a0a14',
+            bgNav: '#0e101f',
+            bgCard: '#131524',
+            accentPurple: '#8b5cf6',
+            accentLavender: '#a78bfa',
+            borderSubtle: '#1e2138',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-[#0a0a14] text-slate-200 font-sans antialiased selection:bg-[#8b5cf6] selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Purple Radial Glow (Subtle background depth matching reference) -->
+  <div class="fixed top-1/4 -right-24 w-80 h-80 bg-[#8b5cf6]/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+  <div class="fixed bottom-1/4 -left-24 w-72 h-72 bg-[#a78bfa]/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full bg-[#0e101f]/95 backdrop-blur-md border-b border-[#1e2138]/80">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <a href="#home" class="text-2xl font-extrabold tracking-wide text-[#a78bfa] hover:text-[#8b5cf6] transition-colors">
+        RIYA.
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Primary Navigation" class="flex flex-wrap items-center justify-center gap-5 sm:gap-7 text-sm font-medium text-slate-300">
+        <a href="#home" class="nav-link hover:text-[#a78bfa] transition-colors py-1">Home</a>
+        <a href="#about" class="nav-link hover:text-[#a78bfa] transition-colors py-1">About</a>
+        <a href="#skills" class="nav-link hover:text-[#a78bfa] transition-colors py-1">Skills</a>
+        <a href="#projects" class="nav-link hover:text-[#a78bfa] transition-colors py-1">Projects</a>
+        <a href="#contact" class="nav-link hover:text-[#a78bfa] transition-colors py-1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-4xl mx-auto px-6 sm:px-8">
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="min-h-[82vh] flex flex-col justify-center py-16">
+      <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.22em] text-[#a78bfa] mb-4">
+        BCA STUDENT
+      </p>
+
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-white mb-6">
+        Hello, I'm <span class="text-[#8b5cf6] block sm:inline">Riya Raj</span>
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-9">
+        An aspiring BCA Student passionate about technology, programming and building creative digital solutions. I am continuously learning and improving my technical skills.
+      </p>
+
+      <div>
+        <a
+          href="#about"
+          class="inline-flex items-center gap-2.5 bg-[#8b5cf6] hover:bg-[#7c3aed] active:scale-[0.99] text-white font-medium text-base px-7 py-3.5 rounded-xl shadow-lg shadow-[#8b5cf6]/25 transition-all duration-200"
+        >
+          <span>Explore My Portfolio</span>
+          <span aria-hidden="true" class="text-lg leading-none">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="py-16 sm:py-20 scroll-mt-24">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-6">
+        About <span class="text-[#8b5cf6]">Me</span>
+      </h2>
+
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+        I am a BCA student interested in software development, programming and modern technologies. I enjoy learning new concepts, solving problems and working on academic projects. My goal is to develop strong technical skills and build useful real-world applications.
+      </p>
+    </section>
+
+    <!-- 3. My Skills Section -->
+    <section id="skills" class="py-16 sm:py-20 scroll-mt-24">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-8">
+        My <span class="text-[#8b5cf6]">Skills</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Skill Card 1: C Programming -->
+        <div class="group bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:shadow-lg hover:shadow-[#8b5cf6]/10">
+          <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] group-hover:text-[#8b5cf6] transition-colors mb-2.5">
+            C Programming
+          </h3>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Learning programming fundamentals.
+          </p>
+        </div>
+
+        <!-- Skill Card 2: HTML & CSS -->
+        <div class="group bg-[#131524] border border-[#8b5cf6]/70 hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-7 transition-all duration-300 shadow-md shadow-[#8b5cf6]/10 hover:shadow-lg hover:shadow-[#8b5cf6]/20">
+          <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] group-hover:text-[#8b5cf6] transition-colors mb-2.5">
+            HTML &amp; CSS
+          </h3>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Building and styling web pages.
+          </p>
+        </div>
+
+        <!-- Skill Card 3: Java -->
+        <div class="group bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:shadow-lg hover:shadow-[#8b5cf6]/10 md:col-span-2">
+          <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] group-hover:text-[#8b5cf6] transition-colors mb-2.5">
+            Java
+          </h3>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Object-oriented programming and application development.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. My Projects Section -->
+    <section id="projects" class="py-16 sm:py-20 scroll-mt-24">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-8">
+        My <span class="text-[#8b5cf6]">Projects</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Project Card 1 -->
+        <article class="group bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:shadow-lg hover:shadow-[#8b5cf6]/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] group-hover:text-[#8b5cf6] transition-colors mb-3 leading-snug">
+              AI-Based Smart Attendance System
+            </h3>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              An academic project concept using Python, OpenCV and face recognition to automate attendance management.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="group bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-7 transition-all duration-300 hover:shadow-lg hover:shadow-[#8b5cf6]/10 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] group-hover:text-[#8b5cf6] transition-colors mb-3 leading-snug">
+              Web Development
+            </h3>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Personal portfolio website built using HTML, CSS and JavaScript.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. My Education Section -->
+    <section id="education" class="py-16 sm:py-20 scroll-mt-24">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-8">
+        My <span class="text-[#8b5cf6]">Education</span>
+      </h2>
+
+      <div class="bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] rounded-2xl p-6 sm:p-8 transition-all duration-300">
+        <h3 class="text-lg sm:text-xl font-bold text-[#a78bfa] mb-2">
+          Bachelor of Computer Applications (BCA)
+        </h3>
+        <p class="text-sm sm:text-base text-slate-300 mb-1">
+          2nd Year Undergraduate Student
+        </p>
+        <p class="text-sm sm:text-base text-slate-300">
+          Gopal Narayan Singh University
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Contact Me Section -->
+    <section id="contact" class="py-16 sm:py-20 scroll-mt-24">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-7">
+        Contact <span class="text-[#8b5cf6]">Me</span>
+      </h2>
+
+      <div class="space-y-4 text-sm sm:text-base text-slate-300 mb-8">
+        <p class="flex flex-wrap items-center gap-2">
+          <span class="font-medium text-slate-200">Email:</span>
+          <a href="mailto:Riyaraj2616@gmail.com" class="text-slate-300 hover:text-[#a78bfa] underline decoration-[#8b5cf6]/50 underline-offset-4 transition-colors">
+            Riyaraj2616@gmail.com
+          </a>
+          <button
+            type="button"
+            onclick="copyEmail()"
+            class="ml-1 text-xs px-2.5 py-1 rounded-lg bg-[#131524] border border-[#1e2138] hover:border-[#8b5cf6] text-[#a78bfa] transition-colors"
+            title="Copy Email"
+          >
+            Copy
+          </button>
+        </p>
+
+        <p class="flex flex-wrap items-center gap-2">
+          <span class="font-medium text-slate-200">GitHub:</span>
+          <a href="https://github.com/Riaa112!" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-[#a78bfa] underline decoration-[#8b5cf6]/50 underline-offset-4 transition-colors">
+            Riaa112!
+          </a>
+        </p>
+
+        <p class="flex flex-wrap items-center gap-2">
+          <span class="font-medium text-slate-200">LinkedIn:</span>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Riya%20Raj" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-[#a78bfa] underline decoration-[#8b5cf6]/50 underline-offset-4 transition-colors">
+            Riya Raj
+          </a>
+        </p>
+      </div>
+
+      <div>
+        <button
+          type="button"
+          onclick="openContactModal()"
+          class="inline-flex items-center justify-center bg-[#8b5cf6] hover:bg-[#7c3aed] active:scale-[0.99] text-white font-medium text-base px-7 py-3.5 rounded-xl shadow-lg shadow-[#8b5cf6]/25 transition-all duration-200"
+        >
+          Get In Touch
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-[#0e101f]/80 border-t border-[#1e2138] mt-10">
+    <div class="max-w-4xl mx-auto px-6 py-6 text-center text-xs sm:text-sm text-slate-400">
+      &copy; 2026 Riya Raj | Personal Portfolio
+    </div>
+  </footer>
+
+  <!-- Interactive Contact Modal -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-[#131524] border border-[#8b5cf6]/50 rounded-2xl w-full max-w-md p-6 sm:p-7 shadow-2xl relative animate-fadeIn">
+      <div class="flex items-center justify-between mb-5">
+        <h3 id="modalTitle" class="text-xl font-bold text-white">
+          Send a <span class="text-[#8b5cf6]">Message</span>
+        </h3>
+        <button
+          type="button"
+          onclick="closeContactModal()"
+          class="text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-[#1e2138] transition-colors"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+      </div>
+
+      <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+        <div>
+          <label for="senderName" class="block text-xs font-medium text-slate-300 mb-1.5">Your Name</label>
+          <input
+            type="text"
+            id="senderName"
+            required
+            placeholder="Enter your name"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#0a0a14] border border-[#1e2138] focus:border-[#8b5cf6] focus:outline-none text-sm text-white placeholder-slate-500"
+          />
+        </div>
+
+        <div>
+          <label for="senderEmail" class="block text-xs font-medium text-slate-300 mb-1.5">Your Email</label>
+          <input
+            type="email"
+            id="senderEmail"
+            required
+            placeholder="Enter your email"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#0a0a14] border border-[#1e2138] focus:border-[#8b5cf6] focus:outline-none text-sm text-white placeholder-slate-500"
+          />
+        </div>
+
+        <div>
+          <label for="senderMessage" class="block text-xs font-medium text-slate-300 mb-1.5">Message</label>
+          <textarea
+            id="senderMessage"
+            rows="3"
+            required
+            placeholder="Write your message for Riya..."
+            class="w-full px-4 py-2.5 rounded-xl bg-[#0a0a14] border border-[#1e2138] focus:border-[#8b5cf6] focus:outline-none text-sm text-white placeholder-slate-500 resize-none"
+          ></textarea>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button
+            type="button"
+            onclick="closeContactModal()"
+            class="px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-[#1e2138] transition-colors"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="px-5 py-2.5 rounded-xl text-sm font-medium bg-[#8b5cf6] hover:bg-[#7c3aed] text-white shadow-md shadow-[#8b5cf6]/25 transition-colors"
+          >
+            Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-[#131524] border border-[#8b5cf6] text-white text-sm px-4 py-3 rounded-xl shadow-xl">
+    <span class="w-2 h-2 rounded-full bg-[#8b5cf6]"></span>
+    <span id="toastMessage">Copied to clipboard!</span>
+  </div>
+
+  <script>
+    // Show custom toast notification
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+      toastMessage.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    // Copy email using execCommand for iframe compatibility
+    function copyEmail() {
+      const email = 'Riyaraj2616@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Email copied: ' + email);
+      } catch (err) {
+        showToast('Email: ' + email);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Modal Controls
+    const modal = document.getElementById('contactModal');
+
+    function openContactModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeContactModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking outside dialog box
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeContactModal();
+      }
+    });
+
+    // Handle Contact Form Submission
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const email = document.getElementById('senderEmail').value.trim();
+      const msg = document.getElementById('senderMessage').value.trim();
+
+      // Open default mail client with pre-filled details
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
+      window.location.href = `mailto:Riyaraj2616@gmail.com?subject=${subject}&body=${body}`;
+
+      document.getElementById('contactForm').reset();
+      closeContactModal();
+      showToast('Opening your email client to send message!');
+    }
+
+    // Highlight active section link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 140;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.remove('text-[#a78bfa]', 'font-semibold');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('text-[#a78bfa]', 'font-semibold');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
